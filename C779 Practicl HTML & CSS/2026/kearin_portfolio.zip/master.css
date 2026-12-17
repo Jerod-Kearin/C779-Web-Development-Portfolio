@@ -1,0 +1,258 @@
+:root {
+    --color0: #FAFAFA;
+    --color1: #FFF4D6;
+    --color2: #222222;
+    --color3: #43B047;
+    --color4: #E52521;
+    --color5: #F5B700;
+    --color6: #FF6A00;
+    --color7: #252525;
+    --color8: #96cc98;
+        
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background: var(--color0);
+    max-width: 1500px;  
+    width: 90%;
+    padding: 20px;
+    margin: 40px auto;
+    line-height: 1.6;
+    
+    
+}
+
+.bar {
+    background-color: var(--color4);
+    height: 1px;
+    border: none;   
+    width: 50%; 
+    
+}
+
+#skillsList {
+    columns: 2;
+    list-style-type: square;
+}
+
+h1 {
+    font-variant: small-caps;
+    text-align: center;
+    font-size: 50px;
+    color: var(--color5);
+    margin: 0;
+}
+
+a:hover {
+    color: var(--color4);
+    padding: 5px;
+    border-radius: 5px;
+    background-color: var(--color3);
+    
+}
+
+h2 {
+    color: var(--color2);
+    padding-bottom: 10px;
+    font-variant: small-caps;
+    font-size: 1.9rem;
+    border-bottom: 5px solid var(--color6);
+    
+}
+
+.cover .hiring {
+    color: var(--color7);
+    font-size: 1.4rem;
+    border-bottom: none;
+    font-variant: small-caps;
+    padding-bottom: 0;
+
+}
+
+h3 {
+    color: var(--color7);
+    font-variant: small-caps;
+    font-size: 1.4rem;
+}
+
+.resume article {
+    color: var(--color2);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 5px solid var(--color4);
+    border-radius: 6px;
+    background-color: var(--color8);    
+    font-weight: bold;
+}
+
+article header {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2px;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+    font-variant: small-caps;
+    font-style: italic;
+}
+
+.resume h3 {
+    color: var(--color7);
+    padding-bottom: 2px;
+    font-variant: small-caps;
+    font-size: 1.4rem;
+}
+
+#contact-info {
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+.contact-label {
+    font-weight: bold;
+    color: var(--color3);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 30px 0;
+    background-color: var(--color3);
+}
+
+th, td {
+    border: 2px solid var(--color4);
+    padding: 12px;
+    text-align: left;
+    vertical-align: top;
+    font-weight: bold;
+    
+}
+
+th {
+    background-color: var(--color5);
+    font-variant: small-caps;
+    font-weight: bold;
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+caption {
+    caption-side: top;
+    margin-bottom: 15px;
+    font-size: 1.6rem;
+    color: var(--color7);
+    font-variant: small-caps;
+}
+
+.cover article {
+    color: var(--color2);
+    padding-left: 15px;
+    margin-bottom: 10px;
+    border-left: 5px solid var(--color4);
+    border-radius: 6px;
+    font-weight: bold;
+    display: inline-block;
+    font-variant: small-caps;
+    font-size: 1.1rem;
+}
+ .cover article h3 {
+    margin-top: 0px;
+ }
+
+ .cover article p:last-child {
+    margin-bottom: 0px;
+ }
+
+
+form {
+    max-width: 700px;
+    margin: 30px 0;
+}
+
+mark {
+    background-color: #E52521;
+    color: #F5B700;
+}
+
+.career h2 {
+    color: var(--color2);
+    padding-bottom: 10px;
+    font-variant: small-caps;
+    font-size: 1.9rem;    
+    border-bottom: none;
+}
+
+
+fieldset {
+    padding: 20px;
+    border: 2px dashed var(--color4);
+    border-radius: 8px;
+    background: #f9f9f9;
+}
+
+
+legend {
+    font-weight: bold;
+    color: var(--color7);
+    padding: 0 10px;
+    text-align: center;
+    font-size: 1.8rem;
+    font-variant: small-caps;
+}
+
+
+label {
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 10px;
+    font-variant: small-caps;
+    font-size: 1.2rem;
+   
+}
+
+
+input[type="text"], 
+input[type="email"], 
+input[type="tel"],
+select, 
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid var(--color6);
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+
+button {
+    margin-top: 15px;
+    padding: 12px 24px;
+    background: var(--color4);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+
+button:hover {
+    background: var(--color4);
+}
+
+
+img, video {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin: 15px 0;
+}
+
+
+
